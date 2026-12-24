@@ -14,6 +14,22 @@
 
 ---
 
+## 🛠️ 캠프에서 만든 프로젝트
+
+SK네트웍스 Family 엔코아 AI 캠퍼스의 데이터 엔지니어링 캠프 2기에서 팀으로 만든 프로젝트와 제가 맡은 일입니다.
+
+| 프로젝트 | 내용 | 맡은 일 |
+|---|---|---|
+| [우심운까](https://github.com/callijee22-ship-it/SK-Networks-Family-Encore-AI-Campus/tree/01_%EC%9A%B0%EC%8B%AC%EC%9A%B4%EA%B9%8C) | 운동 장소 추천과 기록을 돕는 생활체육 웹 서비스 | 지도·지역 랭킹 화면, 캐릭터·운동방 이미지 |
+| [메달리온](https://github.com/callijee22-ship-it/SK-Networks-Family-Encore-AI-Campus/tree/02_%EB%A9%94%EB%8B%AC%EB%A6%AC%EC%98%A8) | F1 데이터 정제·검증·분석 | 프로젝트 기록 정리 |
+| [티켓가드](https://github.com/callijee22-ship-it/SK-Networks-Family-Encore-AI-Campus/tree/03_%ED%8B%B0%EC%BC%93%EA%B0%80%EB%93%9C) | 티켓 예매 시뮬레이션과 이상 징후 관찰 | 팀장, 사용자·관리자 화면, 디자인, 문서·발표 |
+| [HDFS 로그 이상 탐지](https://github.com/callijee22-ship-it/SK-Networks-Family-Encore-AI-Campus/tree/04_HDFS-%EB%A1%9C%EA%B7%B8-%EC%9D%B4%EC%83%81-%ED%83%90%EC%A7%80) | 로그 이상 예측과 모델 운영 | 운영 대시보드, 통합 실행 구성 |
+| [부엉이뷰](https://github.com/callijee22-ship-it/SK-Networks-Family-Encore-AI-Campus/tree/MAIN_%EB%B6%80%EC%97%89%EC%9D%B4%EB%B7%B0) | 집 안 위험 알림과 상황 확인 (파이널, 진행 중) | 알림·보호자 앱의 화면 흐름과 디자인 기준 |
+
+화면과 자료는 [포트폴리오 저장소](https://github.com/callijee22-ship-it/SK-Networks-Family-Encore-AI-Campus)에 모아 두었습니다.
+
+---
+
 ## 📖 지금 공부하고 있어요
 
 ### ☁️ AWS
