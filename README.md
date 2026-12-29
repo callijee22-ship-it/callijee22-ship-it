@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white.svg">
+  <img src="assets/logo-black.svg" alt="류지예 로고" width="220">
+</picture>
+
 # 👋 안녕하세요, 류지예입니다.
 
 ### 📚 배우고, 헷갈리고, 다시 이해하면서 기록하는 중입니다.
